@@ -1,5 +1,3 @@
-# Overview of the project #  
-
 ## Platform ##  
 
 The project was tested on Ubuntu 16.04 and Linux Mint 18.3 with ROS version Kinetic Kame. No significant modifications were made to the system. 
